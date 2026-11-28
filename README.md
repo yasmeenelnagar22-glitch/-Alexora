@@ -71,9 +71,6 @@ The following four-week schedule is the proposed project work plan. Progress and
 | --- | --- | --- |
 | Yasmen Elnagar | Project Lead & Marketing Strategist | Coordinate the team, manage the work plan, lead market research and marketing strategy, define objectives, and review final deliverables. |
 | Ameera Hassan | Content Strategist & Copywriter | Develop content pillars, prepare the content calendar, write social media captions and video scripts, and contribute to the digital guide and SEO content. |
-| Mariam Taha | Visual Designer & Video Editor | Develop visual identity assets, design social media posts, edit short-form videos, and design the digital guide and presentation visuals. |
-| Donia Abdelmonaem | Social Media & Community Manager | Organize publishing, manage social media pages, respond to comments and messages, monitor audience feedback, and document community activity. |
-| Mohamed Abdelwahab | Paid Media & Analytics Specialist | Prepare advertising objectives, audience targeting and proposed budgets, define tracking requirements, analyze available performance data, and prepare reporting summaries. |
 
 
 KPIs

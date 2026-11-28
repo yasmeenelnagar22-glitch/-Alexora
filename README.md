@@ -33,7 +33,7 @@ Project Objectives
 - Increase awareness of Alexora and Alexandria’s tourism experiences.
 - Create useful and engaging tourism content.
 - Build an engaged social media community.
-- Encourage users to request or download the free guide.
+- Encourage users to request or visit the free guide.
 - Apply digital marketing skills through a practical graduation project.
 
 Planned Deliverables
@@ -53,9 +53,7 @@ Planned Deliverables
 
 1. Yasmen Elnagar
 2. Ameera Hassan
-3. Mariam Taha
-4. Donia Abdelmonaem
-5. Mohamed Abdelwahab
+
 
  Work Plan
 The following four-week schedule is the proposed project work plan. Progress and completion status will be updated as work is delivered.

@@ -37,7 +37,7 @@ Mohamed Abdelwahab
 | Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
 | Facebook | [Alexora on Facebook](https://www.facebook.com/profile.php?id=61596285615176) |
 | Instagram | [Alexora on Instagram](https://www.instagram.com/share/BAAsNTL0W-) |
-| Project Infographic | To be uploaded |
+| Project Infographic | [View Infographic](./IMG-20261128-WA0252.jpg) |
 | Marketing Materials | To be uploaded |
 | Final Project Presentation | To be uploaded |
 

@@ -63,6 +63,7 @@ Performance will be evaluated using available platform insights and website anal
 | Market & Competitor Research | [View PDF](./02_Alexora_Market_Competitor_Research_Updated.pdf) |
 | Target Audience & Buyer Personas | [View PDF](./03_Alexora_Target_Audience_Buyer_Personas.pdf) |
 | Digital Marketing Strategy | [View PDF](./04_Alexora_Digital_Marketing_Strategy.pdf) |
+| Content Calendar | [View Excel](./05_Alexora_Content_Calendar.xlsx) |
 | Remaining Marketing Materials | To be uploaded |
 | Final Project Presentation | To be uploaded |
 

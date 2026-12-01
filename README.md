@@ -30,6 +30,27 @@ Mohamed Abdelwahab
 | Yasmen Elnagar | Project team Leader & Digital Marketing Strategist | Project management, market research, marketing strategy, brand direction, website development, campaign planning and performance evaluation. |
 | Ameera Hassan | Content & Social Media Strategist | Content planning, copywriting, storytelling, social media management, creative content and audience engagement. |
 
+## Work Plan
+
+| Phase | Key Activities |
+| --- | --- |
+| Week 1 — Research & Strategy | Market research, audience analysis and marketing objectives. |
+| Week 2 — Branding & Planning | Visual identity, content strategy and content calendar. |
+| Week 3 — Content & Implementation | Social media content, tourism website and campaign execution where applicable. |
+| Week 4 — Evaluation & Delivery | Review available insights, optimize content and prepare the final presentation. |
+
+## Key Performance Indicators (KPIs)
+
+| Objective | KPIs |
+| --- | --- |
+| Brand Awareness | Reach and impressions |
+| Audience Growth | Net new followers |
+| Engagement | Engagement rate, shares and saves |
+| Website Traffic | Link clicks and website visits, where tracked |
+| Paid Campaigns (if implemented) | CTR and CPC |
+
+Performance will be evaluated using available platform insights and website analytics. The work plan is indicative; actual results will be documented separately.
+
 ## Project Files & Links
 
 | Resource | Link / Status |

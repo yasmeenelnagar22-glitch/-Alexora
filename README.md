@@ -19,10 +19,15 @@ Alexora is a digital tourism and cultural heritage brand that connects ancient a
 Egyptian young adults, visitors, and Alexandria residents looking for new experiences.
 
 ## Team & Responsibilities
+Yasmen Elnagar
+Ameera Hassan
+Donia Abdlmonem
+Mariam Taha
+Mohamed Abdelwahab
 
 | Team Member | Role | Responsibilities |
 | --- | --- | --- |
-| Yasmen Elnagar | Project Lead & Digital Marketing Strategist | Project management, market research, marketing strategy, brand direction, website development, campaign planning and performance evaluation. |
+| Yasmen Elnagar | Project team Leader & Digital Marketing Strategist | Project management, market research, marketing strategy, brand direction, website development, campaign planning and performance evaluation. |
 | Ameera Hassan | Content & Social Media Strategist | Content planning, copywriting, storytelling, social media management, creative content and audience engagement. |
 
 ## Project Files & Links

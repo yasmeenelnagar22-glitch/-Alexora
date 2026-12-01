@@ -67,7 +67,7 @@ Performance will be evaluated using available platform insights and website anal
 | Social Media Creatives | [View PDF](./06_Alexora_Social_Media_Creatives.pdf) |
 | SEO Strategy | [View PDF](./07_Alexora_SEO_Strategy.pdf) |
 | Paid Advertising Plan | [View PDF](./08_Alexora_Paid_Advertising_Plan.pdf) |
-| Remaining Marketing Materials | To be uploaded |
+| Performance Report | [View PDF](./09_Alexora_Performance_Report.pdf) |
 | Final Project Presentation | To be uploaded |
 
 Marketing materials will include brand identity, market research and strategy, content calendar, social media creatives, and performance reporting where available.

@@ -1,120 +1,40 @@
-أليكسورا | Alexora
-Discover Alexandria, One Story at a Time إسكندرية على مزاجك
-A Digital Marketing Graduation Project developed as part of the Digital Egypt Pioneers Initiative (DEPI).
+# Alexora
 
-Project Name
-(Alexora | أليكسورا)
-Alexora is a tourism-focused digital brand dedicated to helping people discover Alexandria, Egypt.
+**Discover Alexandria, One Story at a Time | إسكندرية على مزاجك**
 
-Project Idea
-Alexora is a digital marketing graduation project focused on promoting tourism in Alexandria through engaging storytelling, useful recommendations, and inspiring visual content.
+A Digital Marketing Graduation Project — Digital Egypt Pioneers Initiative (DEPI).
 
-The project helps Egyptian visitors and Alexandria residents discover historical landmarks, coastal attractions, local culture, and hidden gems based on their interests, available time, and budget.
+## About the Project
 
-The Problem
-People planning a visit or an outing in Alexandria often find information scattered across different sources, making it difficult to choose suitable places and create a clear itinerary.
+Alexora is a digital tourism and cultural heritage brand that connects ancient and modern Alexandria through storytelling, visual content, and practical travel recommendations. It helps visitors and local residents discover the city's history, landmarks, culture, and hidden gems.
 
-Our Solution
-Develop a tourism brand and an integrated digital marketing campaign that provides accessible content, suggested itineraries, and practical ideas for exploring the city.
+## Project Objectives
 
-Target Audience
-- **Primary audience:** Egyptian young adults planning an outing or a short visit to Alexandria.
-- **Secondary audience:** Alexandria residents looking for new places and experiences within their city.
+- Promote Alexandria as a year-round tourism destination.
+- Build brand awareness and an engaged digital community.
+- Make exploring Alexandria easier through useful content and a bilingual tourism website.
 
-Campaign Offer
-A free digital guide titled:
+## Target Audience
 
-**“A Day in Alexandria Your Way | يوم في إسكندرية على مزاجك”**
+Egyptian young adults, visitors, and Alexandria residents looking for new experiences.
 
-Main Call to Action
-Request or download the free guide.
+## Team & Responsibilities
 
-Project Objectives
-- Increase awareness of Alexora and Alexandria’s tourism experiences.
-- Create useful and engaging tourism content.
-- Build an engaged social media community.
-- Encourage users to request or visit the free guide.
-- Apply digital marketing skills through a practical graduation project.
-
-Planned Deliverables
-- Market and competitor research.
-- Audience segmentation and buyer personas.
-- Brand identity and messaging.
-- Digital marketing and social media strategy.
-- Content calendar.
-- Social media designs and short-form videos.
-- A free digital tourism guide.
-- SEO keyword research and sample tourism content.
-- Paid advertising plans covering objectives, targeting, creatives, and proposed budgets.
-- A performance measurement framework.
-- A final project report and presentation.
-
- Team Members
-
-1. Yasmen Elnagar
-2. Ameera Hassan
-3. donia abdelmoem
-4. mariam taha
-5. mohamed abdelwahab
-
-
- Work Plan
-The following four-week schedule is the proposed project work plan. Progress and completion status will be updated as work is delivered.
-| Phase | Timeline | Main Activities | Expected Deliverables |
-| --- | --- | --- | --- |
-| Research & Strategy | Week 1 | Research the market and competitors, identify audience segments, develop buyer personas, and define campaign objectives. | Research summary, buyer personas, project brief, and marketing strategy. |
-| Branding & Content Planning | Week 2 | Develop the brand identity, tone of voice, content pillars, content calendar, guide outline, and SEO keyword research. | Brand guidelines, content calendar, keyword list, and guide outline. |
-| Content Production & Campaign Preparation | Week 3 | Produce social media designs and videos, prepare the digital guide, write sample SEO content, and develop paid advertising plans. | Content assets, digital guide, sample SEO content, and advertising plan. |
-| Implementation & Evaluation | Week 4 | Publish approved content where possible, manage audience interactions, collect available performance data, and prepare the final presentation. | Published content links, performance report, final presentation, and organized project files. |
-
- Roles & Responsibilities
 | Team Member | Role | Responsibilities |
 | --- | --- | --- |
-| Yasmen Elnagar | Project Lead & Marketing Strategist | Coordinate the team, manage the work plan, lead market research and marketing strategy, define objectives, and review final deliverables. |
-| Ameera Hassan | Content Strategist & Copywriter | Develop content pillars, prepare the content calendar, write social media captions and video scripts, and contribute to the digital guide and SEO content. |
+| Yasmen Elnagar | Project Lead & Digital Marketing Strategist | Project management, market research, marketing strategy, brand direction, website development, campaign planning and performance evaluation. |
+| Ameera Hassan | Content & Social Media Strategist | Content planning, copywriting, storytelling, social media management, creative content and audience engagement. |
 
+## Project Files & Links
 
-KPIs
-The following KPIs will be used to evaluate project performance where implementation and tracking are available.
+| Resource | Link / Status |
+| --- | --- |
+| Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
+| Facebook | Official link pending |
+| Instagram | Official link pending |
+| Final Project Presentation | To be added |
+| Supporting Marketing Materials | To be added |
 
-| Objective | KPI | Measurement Method |
-| --- | --- | --- |
-| Brand Awareness | Reach and impressions | Available platform insights, such as Meta Business Suite. |
-| Audience Growth | Net new followers | Followers at the end of the reporting period minus followers at the start. |
-| Content Engagement | Engagement rate by reach | Total content interactions ÷ reach × 100, using the same reporting scope. |
-| Content Usefulness | Saves and shares | Available post and reel insights. |
-| Video Performance | Video views and average watch time, where available | Available video and reel insights. |
-| Traffic Generation | Link clicks | Platform link-click metrics or tracked links, where configured. |
-| Guide Conversions | Number of guide requests or downloads | Form submissions or tracked download events, where configured. |
-| Conversion Efficiency | Guide conversion rate | Completed guide requests or downloads ÷ relevant landing-page visits × 100, where both are tracked. |
-| Paid Advertising, if implemented | CTR, CPC, and cost per guide conversion | Advertising platform reports and configured conversion tracking. |
-| Project Delivery | Deliverable completion rate | Completed deliverables ÷ planned deliverables × 100. |
+## Instructor
 
-
-Instructor
-**Mr. Momen Elbadri**
-
-Digital Marketing Instructor  
-Digital Egypt Pioneers Initiative (DEPI)
-
-## Project Files
-
-
-| Deliverable | Status | GitHub file path |
-| --- | --- | --- |
-| Project brief | [Add file](deliverables/01_project_brief/Project_Brief_Alexora_v1.pdf) |
-| Market and competitor research | [Add file](deliverables/02_research/Market_and_Competitor_Research_Alexora_v1.pdf) |
-| Audience segments and buyer personas | [Add file](deliverables/03_audience/Audience_and_Buyer_Personas_Alexora_v1.pdf) |
-| Marketing strategy | [Add file](deliverables/04_strategy/Marketing_Strategy_Alexora_v1.pdf) |
-| Brand identity guidelines | [Add file](deliverables/05_branding/Brand_Guidelines_Alexora_v1.pdf) |
-| Social media strategy and content calendar | [Add file](deliverables/06_content_planning/Social_Media_Strategy_and_Content_Calendar_Alexora_v1.xlsx) |
-| Social media designs and short-form videos | [Add file](deliverables/07_creative/README.md) |
-| Free Alexandria digital guide | [Add file](deliverables/08_tourism_guide/A_Day_in_Alexandria_Your_Way_v1.pdf) |
-| SEO keyword research and sample content | [Add file](deliverables/09_seo/SEO_Keywords_and_Sample_Content_Alexora_v1.pdf) |
-| Paid advertising plan | [Add file](deliverables/10_paid_media/Paid_Advertising_Plan_Alexora_v1.pdf) |
-| KPI framework and tracking template | [Add file](deliverables/11_measurement/KPI_Framework_and_Tracking_Template_Alexora_v1.xlsx) |
-| Final project report | [Add file](deliverables/12_final_report/Final_Project_Report_Alexora_v1.pdf) |
-| Final presentation | [Add file](deliverables/13_presentation/Alexora_Final_Presentation_v1.pdf) |
-| Social media pages and published content | [Add file](deliverables/14_published_content/README.md) |
-
-
+**Mr. Momen Elbadri** — Digital Marketing Instructor, DEPI.

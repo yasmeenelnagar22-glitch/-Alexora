@@ -37,8 +37,11 @@ Mohamed Abdelwahab
 | Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
 | Facebook | [Alexora on Facebook](https://www.facebook.com/profile.php?id=61596285615176) |
 | Instagram | [Alexora on Instagram](https://www.instagram.com/share/BAAsNTL0W-) |
-| Final Project Presentation | To be added |
-| Supporting Marketing Materials | To be added |
+| Project Infographic | To be uploaded |
+| Marketing Materials | To be uploaded |
+| Final Project Presentation | To be uploaded |
+
+Marketing materials will include brand identity, market research and strategy, content calendar, social media creatives, and performance reporting where available.
 
 ## Instructor
 

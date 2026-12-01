@@ -62,6 +62,7 @@ Performance will be evaluated using available platform insights and website anal
 | Brand Identity & Guidelines | [View PDF](./01_Alexora_Brand_Guidelines_Updated.pdf) |
 | Market & Competitor Research | [View PDF](./02_Alexora_Market_Competitor_Research_Updated.pdf) |
 | Target Audience & Buyer Personas | [View PDF](./03_Alexora_Target_Audience_Buyer_Personas.pdf) |
+| Digital Marketing Strategy | [View PDF](./04_Alexora_Digital_Marketing_Strategy.pdf) |
 | Remaining Marketing Materials | To be uploaded |
 | Final Project Presentation | To be uploaded |
 

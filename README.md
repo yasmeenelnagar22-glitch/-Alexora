@@ -65,6 +65,7 @@ Performance will be evaluated using available platform insights and website anal
 | Digital Marketing Strategy | [View PDF](./04_Alexora_Digital_Marketing_Strategy.pdf) |
 | Content Calendar | [View Excel](./05_Alexora_Content_Calendar.xlsx) |
 | Social Media Creatives | [View PDF](./06_Alexora_Social_Media_Creatives.pdf) |
+| SEO Strategy | [View PDF](./07_Alexora_SEO_Strategy.pdf) |
 | Remaining Marketing Materials | To be uploaded |
 | Final Project Presentation | To be uploaded |
 

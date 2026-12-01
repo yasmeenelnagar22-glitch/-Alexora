@@ -30,8 +30,8 @@ Egyptian young adults, visitors, and Alexandria residents looking for new experi
 | Resource | Link / Status |
 | --- | --- |
 | Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
-| Facebook | Official link pending |
-| Instagram | Official link pending |
+| Facebook | [Alexora on Facebook](https://www.facebook.com/profile.php?id=61596285615176) |
+| Instagram | [Alexora on Instagram](https://www.instagram.com/share/BAAsNTL0W-) |
 | Final Project Presentation | To be added |
 | Supporting Marketing Materials | To be added |
 

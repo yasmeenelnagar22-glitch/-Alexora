@@ -59,7 +59,8 @@ Performance will be evaluated using available platform insights and website anal
 | Facebook | [Alexora on Facebook](https://www.facebook.com/profile.php?id=61596285615176) |
 | Instagram | [Alexora on Instagram](https://www.instagram.com/share/BAAsNTL0W-) |
 | Project Infographic | [View Infographic](./IMG-20261128-WA0252.jpg) |
-| Marketing Materials | To be uploaded |
+| Brand Identity & Guidelines | [View PDF](./01_Alexora_Brand_Guidelines_Updated.pdf) |
+| Remaining Marketing Materials | To be uploaded |
 | Final Project Presentation | To be uploaded |
 
 Marketing materials will include brand identity, market research and strategy, content calendar, social media creatives, and performance reporting where available.

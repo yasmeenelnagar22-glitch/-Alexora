@@ -2,77 +2,57 @@
 
 **Discover Alexandria, One Story at a Time | إسكندرية على مزاجك**
 
-A Digital Marketing Graduation Project — Digital Egypt Pioneers Initiative (DEPI).
+Digital Marketing Graduation Project — Digital Egypt Pioneers Initiative (DEPI).
 
-## About the Project
+## Project Overview
 
-Alexora is a digital tourism and cultural heritage brand that connects ancient and modern Alexandria through storytelling, visual content, and practical travel recommendations. It helps visitors and local residents discover the city's history, landmarks, culture, and hidden gems.
+Alexora connects ancient and modern Alexandria through cultural storytelling, visual content and a bilingual tourism website.
 
-## Project Objectives
+**Objectives:** Promote year-round tourism, build brand awareness and engagement, and simplify local discovery.
 
-- Promote Alexandria as a year-round tourism destination.
-- Build brand awareness and an engaged digital community.
-- Make exploring Alexandria easier through useful content and a bilingual tourism website.
-
-## Target Audience
-
-Egyptian young adults, visitors, and Alexandria residents looking for new experiences.
+**Target audience:** Egyptian young adults, Alexandria residents and visitors.
 
 ## Team & Responsibilities
-Yasmen Elnagar
-Ameera Hassan
-Donia Abdlmonem
-Mariam Taha
-Mohamed Abdelwahab
 
-| Team Member | Role | Responsibilities |
-| --- | --- | --- |
-| Yasmen Elnagar | Project team Leader & Digital Marketing Strategist | Project management, market research, marketing strategy, brand direction, website development, campaign planning and performance evaluation. |
-| Ameera Hassan | Content & Social Media Strategist | Content planning, copywriting, storytelling, social media management, creative content and audience engagement. |
+**Team:** Yasmen Elnagar · Ameera Hassan · Donia Abdlmonem · Mariam Taha · Mohamed Abdelwahab
+
+| Lead | Role & responsibilities |
+| --- | --- |
+| Yasmen Elnagar | Project Team Leader & Digital Marketing Strategist — project management, research, strategy, brand direction, website development, campaign planning and performance evaluation. |
+| Ameera Hassan | Content & Social Media Strategist — content planning, copywriting, storytelling, social media management, creative content and audience engagement. |
+
+**Instructor:** Mr. Momen Elbadri — Digital Marketing Instructor, DEPI.
 
 ## Work Plan
 
-| Phase | Key Activities |
+| Week | Focus |
 | --- | --- |
-| Week 1 — Research & Strategy | Market research, audience analysis and marketing objectives. |
-| Week 2 — Branding & Planning | Visual identity, content strategy and content calendar. |
-| Week 3 — Content & Implementation | Social media content, tourism website and campaign execution where applicable. |
-| Week 4 — Evaluation & Delivery | Review available insights, optimize content and prepare the final presentation. |
+| 1 | Research, audience analysis and objectives |
+| 2 | Branding, strategy and content planning |
+| 3 | Social content and website implementation |
+| 4 | Performance review and final presentation |
 
-## Key Performance Indicators (KPIs)
+## KPIs
 
-| Objective | KPIs |
+Reach and impressions · Net new followers · Engagement rate, shares and saves · Link clicks and website visits (where tracked).
+
+Paid advertising is a proposed plan only; CTR and CPC apply if campaigns are implemented. Actual results are reported separately. Audience personas are research-informed hypotheses; no primary survey has been conducted.
+
+## Project Links
+
+[Website](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) · [Facebook](https://www.facebook.com/profile.php?id=61596285615176) · [Instagram](https://www.instagram.com/share/BAAsNTL0W-) · [Infographic](./IMG-20261128-WA0252.jpg) · [Website Source Code](./Web-file-main.zip?raw=true)
+
+## Marketing Deliverables
+
+| Document | File |
 | --- | --- |
-| Brand Awareness | Reach and impressions |
-| Audience Growth | Net new followers |
-| Engagement | Engagement rate, shares and saves |
-| Website Traffic | Link clicks and website visits, where tracked |
-| Paid Campaigns (if implemented) | CTR and CPC |
-
-Performance will be evaluated using available platform insights and website analytics. The work plan is indicative; actual results will be documented separately.
-
-## Project Files & Links
-
-| Resource | Link / Status |
-| --- | --- |
-| Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
-| Website Source Code | [Download ZIP](./Web-file-main.zip?raw=true) |
-| Facebook | [Alexora on Facebook](https://www.facebook.com/profile.php?id=61596285615176) |
-| Instagram | [Alexora on Instagram](https://www.instagram.com/share/BAAsNTL0W-) |
-| Project Infographic | [View Infographic](./IMG-20261128-WA0252.jpg) |
-| Brand Identity & Guidelines | [View PDF](./01_Alexora_Brand_Guidelines_Updated.pdf) |
-| Market & Competitor Research | [View PDF](./02_Alexora_Market_Competitor_Research_Updated.pdf) |
-| Target Audience & Buyer Personas | [View PDF](./03_Alexora_Target_Audience_Buyer_Personas.pdf) |
-| Digital Marketing Strategy | [View PDF](./04_Alexora_Digital_Marketing_Strategy.pdf) |
-| Content Calendar | [View Excel](./05_Alexora_Content_Calendar.xlsx) |
-| Social Media Creatives | [View PDF](./06_Alexora_Social_Media_Creatives.pdf) |
-| SEO Strategy | [View PDF](./07_Alexora_SEO_Strategy.pdf) |
-| Paid Advertising Plan | [View PDF](./08_Alexora_Paid_Advertising_Plan.pdf) |
-| Performance Report | [View PDF](./09_Alexora_Performance_Report.pdf) |
-| Final Project Presentation | To be uploaded |
-
-Marketing materials will include brand identity, market research and strategy, content calendar, social media creatives, and performance reporting where available.
-
-## Instructor
-
-**Mr. Momen Elbadri** — Digital Marketing Instructor, DEPI.
+| 01. Brand Guidelines | [PDF](./01_Alexora_Brand_Guidelines_Updated.pdf) |
+| 02. Market & Competitor Research | [PDF](./02_Alexora_Market_Competitor_Research_Updated.pdf) |
+| 03. Target Audience & Buyer Personas | [PDF](./03_Alexora_Target_Audience_Buyer_Personas.pdf) |
+| 04. Digital Marketing Strategy | [PDF](./04_Alexora_Digital_Marketing_Strategy.pdf) |
+| 05. Content Calendar | [Excel](./05_Alexora_Content_Calendar.xlsx) |
+| 06. Social Media Creatives | [PDF](./06_Alexora_Social_Media_Creatives.pdf) |
+| 07. SEO Strategy | [PDF](./07_Alexora_SEO_Strategy.pdf) |
+| 08. Paid Advertising Plan | [PDF](./08_Alexora_Paid_Advertising_Plan.pdf) |
+| 09. Performance Report | [PDF](./09_Alexora_Performance_Report.pdf) |
+| Final Presentation | Pending upload |

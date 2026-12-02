@@ -56,6 +56,7 @@ Performance will be evaluated using available platform insights and website anal
 | Resource | Link / Status |
 | --- | --- |
 | Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
+| Website Source Code | [Download ZIP](./Web-file-main.zip?raw=true) |
 | Facebook | [Alexora on Facebook](https://www.facebook.com/profile.php?id=61596285615176) |
 | Instagram | [Alexora on Instagram](https://www.instagram.com/share/BAAsNTL0W-) |
 | Project Infographic | [View Infographic](./IMG-20261128-WA0252.jpg) |

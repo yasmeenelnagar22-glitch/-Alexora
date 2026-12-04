@@ -19,41 +19,56 @@ Alexora is a digital tourism and cultural heritage brand that connects ancient a
 Egyptian young adults, visitors, and Alexandria residents looking for new experiences.
 
 ## Team & Responsibilities
-Yasmen Elnagar
-Ameera Hassan
-Donia Abdlmonem
-Mariam Taha
-Mohamed Abdelwahab
 
-| Team Member | Role | Responsibilities |
+Team members:
+
+- Yasmine A. Elnagar
+- Ameera Hassan El-Adawy
+- Donia Abdlmonem
+- Mariam Taha
+- Mohamed Abdelwahab
+
+| Team member | Role | Responsibilities |
 | --- | --- | --- |
-| Yasmen Elnagar | Project team Leader & Digital Marketing Strategist | Project management, market research, marketing strategy, brand direction, website development, campaign planning and performance evaluation. |
-| Ameera Hassan | Content & Social Media Strategist | Content planning, copywriting, storytelling, social media management, creative content and audience engagement. |
+| Yasmine A. Elnagar | Project Lead & Digital Marketing Strategist | Project coordination, research, strategy, brand direction, website development and performance review. |
+| Ameera Hassan El-Adawy | Content & Social Media Strategist | Content planning, copywriting, storytelling, social media publishing, creative content and community engagement. |
+
+The other team members are listed without individual role assignments.
 
 ## Work Plan
 
-| Phase | Key Activities |
+| Phase | Key activities |
 | --- | --- |
 | Week 1 — Research & Strategy | Market research, audience analysis and marketing objectives. |
 | Week 2 — Branding & Planning | Visual identity, content strategy and content calendar. |
-| Week 3 — Content & Implementation | Social media content, tourism website and campaign execution where applicable. |
+| Week 3 — Content & Implementation | Social media content, tourism website and campaign execution. |
 | Week 4 — Evaluation & Delivery | Review available insights, optimize content and prepare the final presentation. |
 
-## Key Performance Indicators (KPIs)
+## Shared Content Calendar
 
-| Objective | KPIs |
-| --- | --- |
-| Brand Awareness | Reach and impressions |
-| Audience Growth | Net new followers |
-| Engagement | Engagement rate, shares and saves |
-| Website Traffic | Link clicks and website visits, where tracked |
-| Paid Campaigns (if implemented) | CTR and CPC |
+The presentation and repository workbook use the same December plan: **12 posts from 5 to 30 December 2026, including 4 Reels**. Dates, topics, formats and calls to action are aligned in both files. Calendar mix: 2 heritage stories, 6 outing guides, 2 local-culture posts and 2 community posts.
 
-Performance will be evaluated using available platform insights and website analytics. The work plan is indicative; actual results will be documented separately.
+## KPI Framework & Current Evidence
+
+The proposed four-week pilot targets are:
+
+| KPI | Target |
+| --- | ---: |
+| Reach | 5,000 accounts |
+| Net new Facebook followers | 100 |
+| Engagement rate by reach | 3% |
+| Outbound clicks | 100 |
+| Exploratory survey responses | 30 |
+
+**Facebook Page overview (7 Nov–4 Dec 2026, 28 days):** 4,934 views and 320 interactions.
+
+**Meta campaign snapshot (5 Dec 2026, one day; campaign active at capture):** EGP 90.48 spent, 3,419 views, 3,102 viewers, 251 Facebook Page visits, 79 Facebook follows and 149 link clicks. The campaign showed a daily budget of EGP 200 and an ongoing duration.
+
+The campaign snapshot and 28-day Page overview are separate reporting windows. Campaign follows are not equivalent to full-period net follower growth. Engagement rate by reach cannot be calculated from the supplied metrics. The exploratory survey has not been conducted; Instagram analytics were not supplied.
 
 ## Project Files & Links
 
-| Resource | Link / Status |
+| Resource | File |
 | --- | --- |
 | Alexora Website | [Explore Alexora](https://alexora-alexandria-cultural-heritage-tourism.ai.studio/) |
 | Website Source Code | [Download ZIP](./Web-file-main.zip?raw=true) |
@@ -64,14 +79,12 @@ Performance will be evaluated using available platform insights and website anal
 | Market & Competitor Research | [View PDF](./02_Alexora_Market_Competitor_Research_Updated.pdf) |
 | Target Audience & Buyer Personas | [View PDF](./03_Alexora_Target_Audience_Buyer_Personas.pdf) |
 | Digital Marketing Strategy | [View PDF](./04_Alexora_Digital_Marketing_Strategy.pdf) |
-| Content Calendar | [View Excel](./05_Alexora_Content_Calendar.xlsx) |
+| Shared Content Calendar | [View Excel](./05_Alexora_Content_Calendar.xlsx) |
 | Social Media Creatives | [View PDF](./06_Alexora_Social_Media_Creatives.pdf) |
 | SEO Strategy | [View PDF](./07_Alexora_SEO_Strategy.pdf) |
-| Paid Advertising Plan | [View PDF](./08_Alexora_Paid_Advertising_Plan.pdf) |
+| Paid Campaign Plan & Snapshot | [View PDF](./08_Alexora_Paid_Advertising_Plan.pdf) |
+| Campaign Evidence Screenshot | [View PNG](./10_Meta_Campaign_Snapshot.png) |
 | Performance Report | [View PDF](./09_Alexora_Performance_Report.pdf) |
-| Final Project Presentation | To be uploaded |
-
-Marketing materials will include brand identity, market research and strategy, content calendar, social media creatives, and performance reporting where available.
 
 ## Instructor
 

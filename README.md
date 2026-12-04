@@ -85,6 +85,8 @@ The campaign snapshot and 28-day Page overview are separate reporting windows. C
 | Paid Campaign Plan & Snapshot | [View PDF](./08_Alexora_Paid_Advertising_Plan.pdf) |
 | Campaign Evidence Screenshot | [View PNG](./10_Meta_Campaign_Snapshot.png) |
 | Performance Report | [View PDF](./09_Alexora_Performance_Report.pdf) |
+| Final Project Presentation — PowerPoint | [Download PPTX](./11_Alexora_Graduation_Final_Updated.pptx?raw=true) |
+| Final Project Presentation — PDF | [View PDF](./12_Alexora_Graduation_Final_Updated.pdf) |
 
 ## Instructor
 
